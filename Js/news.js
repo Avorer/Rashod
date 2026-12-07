@@ -20,7 +20,7 @@
                 "Всем тюнинга и до встречи на площадке! ⭐<br><br>" +
                 "<a href=\"https://t.me/c/4351110797/5075\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--signal);\">Оригинальный пост</a>.",
             date: "07.12.2026",
-            image: "img/news/winter-stage-2026.webp"
+            image: "img/news/winter-stage-2026.png"
         },
          {
             title: "РЕЗУЛЬТАТЫ ТАЙМ АТТАК 4 ОКТЯБРЯ",
